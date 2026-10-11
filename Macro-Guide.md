@@ -24,4 +24,4 @@ Description of common functions available regardless of which macro is running.
 
 ---
 
-**Language:** [Русский](Руководство-по-макросам) | English
+**Language:** English | [Русский](Руководство-по-макросам)
