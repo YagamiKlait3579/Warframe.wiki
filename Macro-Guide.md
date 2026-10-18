@@ -149,7 +149,7 @@ Quickly switches to Operator mode, triggers the Madurai Focus passive **Power Tr
 
 This function streamlines the buffing sequence, allowing you to prepare your next Warframe ability without performing every step manually.
 
-`cameraSTB` determines how far the camera is raised back up after applying the buff. Adjust this value according to your mouse sensitivity in Warframe.
+`cameraSTB` - determines how far the camera is raised back up after applying the buff. Adjust this value according to your mouse sensitivity in Warframe.
 
 **Key:** `mAbilityBuffKey`
 
@@ -214,7 +214,7 @@ The function also has a `RepairArchGun` setting. When enabled, it additionally f
 
 Speeds up missions by skipping lengthy dialogue between mission stages. When activated, the macro interrupts the current dialogue so the mission can proceed to the next stage sooner.
 
-`DialogueSkipScale` is the game's UI scale. It is used to correctly identify the position of the menu button that skips dialogue. Set it to match the UI scale selected in Warframe's settings.
+`DialogueSkipScale` - is the game's UI scale. It is used to correctly identify the position of the menu button that skips dialogue. Set it to match the UI scale selected in Warframe's settings.
 
 **Key:** `DialogueSkipKey`
 
