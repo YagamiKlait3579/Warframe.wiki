@@ -1,3 +1,5 @@
+**Язык:** Русский | [English](Macro-Guide)
+
 ---
 ---
 # Warframe Game Settings
